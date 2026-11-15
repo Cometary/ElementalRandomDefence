@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: daffc0ed498c1497a9778e733ac75e47, type: 3}
+  m_Name: LegendRecipes
+  m_EditorClassIdentifier: 
+  recipes:
+  - result: {fileID: 11400000, guid: a1a7b8b61b07b4a6692e65796a215fd3, type: 2}
+    coreIngredient1: {fileID: 11400000, guid: 281ee87dee34343ecac5a6521a60b09d, type: 2}
+    coreIngredient2: {fileID: 11400000, guid: 87c5db0efe1c8412badbe67ea9bff463, type: 2}
+  - result: {fileID: 11400000, guid: 9cd035aa784ff40c98990bae6aa1784b, type: 2}
+    coreIngredient1: {fileID: 11400000, guid: f492ea50db28e48b7b4999ceae765138, type: 2}
+    coreIngredient2: {fileID: 11400000, guid: 87c5db0efe1c8412badbe67ea9bff463, type: 2}
+  - result: {fileID: 11400000, guid: 29308183eea9746f1b8e797deb9c2b2d, type: 2}
+    coreIngredient1: {fileID: 11400000, guid: 21a35962c735e4eee937905d8b2b8c10, type: 2}
+    coreIngredient2: {fileID: 11400000, guid: f492ea50db28e48b7b4999ceae765138, type: 2}
+  - result: {fileID: 11400000, guid: 6721550b965c642a2b74d78d8b78a2ac, type: 2}
+    coreIngredient1: {fileID: 11400000, guid: 24a3c4a8da2fe462cadefe57b1e11499, type: 2}
+    coreIngredient2: {fileID: 11400000, guid: 83085e69f66524e0aa90a7f823701358, type: 2}
+  - result: {fileID: 11400000, guid: 01112d746e4c245978c203e125fa8f76, type: 2}
+    coreIngredient1: {fileID: 11400000, guid: 83085e69f66524e0aa90a7f823701358, type: 2}
+    coreIngredient2: {fileID: 11400000, guid: 281ee87dee34343ecac5a6521a60b09d, type: 2}

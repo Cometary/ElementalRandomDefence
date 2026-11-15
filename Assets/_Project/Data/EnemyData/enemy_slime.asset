@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a3095a42aa7614a54b979f0674d975f4, type: 3}
+  m_Name: enemy_slime
+  m_EditorClassIdentifier: 
+  enemyId: enemy_slime
+  displayName: "\uC2AC\uB77C\uC784"
+  maxHp: 40
+  moveSpeed: 2
+  baseDefense: 0
+  armorType: 0
+  enemyPrefab: {fileID: -2440650888640737177, guid: 1f7e10c8d0dc04b6eb50d806c94a580c, type: 3}
+  isBoss: 0
+  goldReward: 3

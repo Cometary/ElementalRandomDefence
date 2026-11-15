@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7de8ea12f0871465fab06e4f7f9f109d, type: 3}
+  m_Name: MainWaveScaling
+  m_EditorClassIdentifier: 
+  hpGrowthPerWave: 1.055
+  defensePerWave: 0.25
+  hpBonusPerTenWaves: 1.3
+  defenseBonusPerTenWaves: 2
+  goldGrowthPerWave: 1.03
+  goldBonusPerTenWaves: 1.1
+  clearBonusGold: 20
+  clearBonusGrowth: 1.02
+  enemyCountGrowth: 0.3
+  maxEnemyCount: 40
+  minSpawnInterval: 0.3
+  bossInterval: 5
+  armorRotationInterval: 3

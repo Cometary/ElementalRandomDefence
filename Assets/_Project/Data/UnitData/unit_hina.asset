@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3b9f9bfb1d7974cfc9b3ae6962b212bb, type: 3}
+  m_Name: unit_hina
+  m_EditorClassIdentifier: 
+  unitId: unit_hina
+  displayName: "\uD788\uB098"
+  tier: 3
+  family: 5
+  attackType: 2
+  targetingType: 0
+  attackDamage: 48
+  attackSpeed: 1.2
+  attackRange: 16
+  canEquip: 1
+  unitPrefab: {fileID: 4867853259699376904, guid: 3d5c82389f1e34432b8ca3c9f8a02d95, type: 3}
+  statusEffect: {fileID: 11400000, guid: 4a26e24a39ab24ddface9168ecab1245, type: 2}
+  statusEffectChance: 0.9

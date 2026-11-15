@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3b9f9bfb1d7974cfc9b3ae6962b212bb, type: 3}
+  m_Name: unit_misaki
+  m_EditorClassIdentifier: 
+  unitId: unit_misaki
+  displayName: "\uBBF8\uC0AC\uD0A4"
+  tier: 0
+  family: 2
+  attackType: 0
+  targetingType: 0
+  attackDamage: 8
+  attackSpeed: 1
+  attackRange: 14
+  canEquip: 0
+  unitPrefab: {fileID: 7031589593302977521, guid: 65c4f0ecb61764ca69d01f5a67e84d5c, type: 3}
+  statusEffect: {fileID: 0}
+  statusEffectChance: 1

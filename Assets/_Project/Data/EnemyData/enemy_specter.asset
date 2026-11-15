@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a3095a42aa7614a54b979f0674d975f4, type: 3}
+  m_Name: enemy_specter
+  m_EditorClassIdentifier: 
+  enemyId: enemy_specter
+  displayName: "\uC2A4\uD399\uD130"
+  maxHp: 60
+  moveSpeed: 3.5
+  baseDefense: 0
+  armorType: 2
+  enemyPrefab: {fileID: -2440650888640737177, guid: 915db7476a7b54f218ff41d1eebc091c, type: 3}
+  isBoss: 0
+  goldReward: 4

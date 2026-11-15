@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3b9f9bfb1d7974cfc9b3ae6962b212bb, type: 3}
+  m_Name: unit_hanako
+  m_EditorClassIdentifier: 
+  unitId: unit_hanako
+  displayName: "\uD558\uB098\uCF54"
+  tier: 0
+  family: 0
+  attackType: 0
+  targetingType: 0
+  attackDamage: 7
+  attackSpeed: 1.2
+  attackRange: 13
+  canEquip: 0
+  unitPrefab: {fileID: 4176087240593136454, guid: 7c32a5d6392a34b318a0236a9db8ce32, type: 3}
+  statusEffect: {fileID: 0}
+  statusEffectChance: 1

@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3b9f9bfb1d7974cfc9b3ae6962b212bb, type: 3}
+  m_Name: unit_wakamo
+  m_EditorClassIdentifier: 
+  unitId: unit_wakamo
+  displayName: "\uC640\uCE74\uBAA8"
+  tier: 4
+  family: 1
+  attackType: 1
+  targetingType: 1
+  attackDamage: 90
+  attackSpeed: 0.5
+  attackRange: 16
+  canEquip: 1
+  unitPrefab: {fileID: 2887177575247875971, guid: 4c107c3ba327a4b1e8d0d2266b8dc0f5, type: 3}
+  statusEffect: {fileID: 11400000, guid: 4a26e24a39ab24ddface9168ecab1245, type: 2}
+  statusEffectChance: 1

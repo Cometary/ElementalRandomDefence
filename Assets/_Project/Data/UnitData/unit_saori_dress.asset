@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3b9f9bfb1d7974cfc9b3ae6962b212bb, type: 3}
+  m_Name: unit_saori_dress
+  m_EditorClassIdentifier: 
+  unitId: unit_saori_dress
+  displayName: "\uB4DC\uB808\uC2A4\uC0AC\uC624\uB9AC"
+  tier: 2
+  family: 2
+  attackType: 3
+  targetingType: 0
+  attackDamage: 22
+  attackSpeed: 0.9
+  attackRange: 15
+  canEquip: 1
+  unitPrefab: {fileID: 3768556525778945466, guid: c0c1a000c3d344aed9b27b9cf8b4e209, type: 3}
+  statusEffect: {fileID: 11400000, guid: a6a71254b5a2e454a87b863418d63c6b, type: 2}
+  statusEffectChance: 0.6

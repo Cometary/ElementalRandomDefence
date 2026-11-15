@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3b9f9bfb1d7974cfc9b3ae6962b212bb, type: 3}
+  m_Name: unit_nagisa
+  m_EditorClassIdentifier: 
+  unitId: unit_nagisa
+  displayName: "\uB098\uAE30\uC0AC"
+  tier: 2
+  family: 0
+  attackType: 1
+  targetingType: 1
+  attackDamage: 30
+  attackSpeed: 1
+  attackRange: 13
+  canEquip: 1
+  unitPrefab: {fileID: 5447364506008761265, guid: 362f7a199320346cdb87e387edbeeda6, type: 3}
+  statusEffect: {fileID: 11400000, guid: 065e8ef6c77394e0d99282132a37ff9a, type: 2}
+  statusEffectChance: 0.6
