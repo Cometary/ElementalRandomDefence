@@ -98,7 +98,7 @@ public class UnitInfoPanel : MonoBehaviour
 
     /// <summary>
     /// 창고에 있는 유닛(그리드에 없는 유닛)의 정보를 표시한다.
-    /// 학원 강화는 배치 여부와 상관없이 적용되므로 같은 수치로 계산한다.
+    /// 세력 강화는 배치 여부와 상관없이 적용되므로 같은 수치로 계산한다.
     /// </summary>
     public void ShowData(UnitData data, int stackCount)
     {
@@ -161,7 +161,7 @@ public class UnitInfoPanel : MonoBehaviour
             : "불가 (최종 등급)";
 
         _statsText.text =
-            $"학원: {familyName}\n" +
+            $"세력: {familyName}\n" +
             $"공격력: {FormatStat(data.attackDamage, damage)}\n" +
             $"공속: {FormatStat(data.attackSpeed, attackSpeed)}/초\n" +
             $"사거리: {FormatStat(data.attackRange, range)}\n" +
@@ -209,17 +209,5 @@ public class UnitInfoPanel : MonoBehaviour
         };
     }
 
-    private static string GetFamilyName(UnitFamily family)
-    {
-        return family switch
-        {
-            UnitFamily.Water => "트리니티",
-            UnitFamily.Salt => "백귀야행",
-            UnitFamily.Gas => "기타 학원",
-            UnitFamily.Acid => "밀레니엄",
-            UnitFamily.Metal => "아비도스",
-            UnitFamily.Organic => "게헨나",
-            _ => family.ToString()
-        };
-    }
+    private static string GetFamilyName(UnitFamily family) => GameText.FamilyName(family);
 }

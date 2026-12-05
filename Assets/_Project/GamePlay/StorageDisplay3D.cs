@@ -4,7 +4,7 @@ using UnityEngine.UI;
 
 /// <summary>
 /// 전투 맵 왼쪽 3D 공간에 창고를 표시한다.
-/// 학원별(가로) × 등급별(세로)로 유닛을 배치하고,
+/// 세력별(가로) × 등급별(세로)로 유닛을 배치하고,
 /// 보유 수를 xN으로 표시한다. 클릭하면 그리드에 배치된다.
 /// </summary>
 public class StorageDisplay3D : MonoBehaviour
@@ -190,7 +190,7 @@ public class StorageDisplay3D : MonoBehaviour
     }
 
     /// <summary>
-    /// 학원 이름 헤더를 생성한다.
+    /// 세력 이름 헤더를 생성한다.
     /// </summary>
     private void CreateHeaders()
     {
@@ -232,7 +232,7 @@ public class StorageDisplay3D : MonoBehaviour
             _countLabels.Remove(id);
         }
 
-        // 학원별 세로 인덱스 추적
+        // 세력별 세로 인덱스 추적
         var rowIndex = new Dictionary<UnitFamily, int>();
         foreach (var f in families) rowIndex[f] = 0;
 
@@ -416,27 +416,9 @@ public class StorageDisplay3D : MonoBehaviour
         UnitFamily.Organic, UnitFamily.Acid, UnitFamily.Gas
     };
 
-    private string GetFamilyName(UnitFamily f) => f switch
-    {
-        UnitFamily.Metal => "아비도스",
-        UnitFamily.Salt => "백귀야행",
-        UnitFamily.Water => "트리니티",
-        UnitFamily.Organic => "게헨나",
-        UnitFamily.Acid => "밀레니엄",
-        UnitFamily.Gas => "기타",
-        _ => f.ToString()
-    };
+    private string GetFamilyName(UnitFamily f) => GameText.FamilyName(f);
 
-    private Color GetFamilyColor(UnitFamily f) => f switch
-    {
-        UnitFamily.Metal => new Color(0.9f, 0.8f, 0.4f),
-        UnitFamily.Salt => new Color(0.8f, 0.5f, 0.9f),
-        UnitFamily.Water => new Color(0.4f, 0.7f, 1f),
-        UnitFamily.Organic => new Color(1f, 0.5f, 0.5f),
-        UnitFamily.Acid => new Color(0.4f, 0.9f, 0.9f),
-        UnitFamily.Gas => new Color(0.8f, 0.8f, 0.8f),
-        _ => Color.white
-    };
+    private Color GetFamilyColor(UnitFamily f) => GameText.FamilyColor(f);
 }
 
 /// <summary>

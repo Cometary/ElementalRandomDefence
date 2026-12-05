@@ -214,7 +214,7 @@ public class RecipeEditorWindow : EditorWindow
     }
 
     /// <summary>
-    /// 전설 합성 레시피 편집 섹션 (핵심 재료 2종 + 아무 에이스 구조는 유지).
+    /// 전설 합성 레시피 편집 섹션 (핵심 재료 2종 + 아무 영웅 구조는 유지).
     /// </summary>
     private void DrawLegendSection()
     {
@@ -260,7 +260,7 @@ public class RecipeEditorWindow : EditorWindow
                 EditorUtility.SetDirty(_legendDB);
             }
 
-            GUILayout.Label("+ 아무 에이스", GUILayout.Width(90));
+            GUILayout.Label("+ 아무 영웅", GUILayout.Width(90));
 
             EditorGUILayout.EndHorizontal();
         }
@@ -301,14 +301,6 @@ public class RecipeEditorWindow : EditorWindow
         Debug.Log("[합성표 편집기] 저장 완료!");
     }
 
-    private string GetTierName(UnitTier t) => t switch
-    {
-        UnitTier.Normal => "연습생",
-        UnitTier.Rare => "정규",
-        UnitTier.Epic => "정예",
-        UnitTier.Unique => "에이스",
-        UnitTier.Legend => "전설",
-        _ => t.ToString()
-    };
+    private string GetTierName(UnitTier t) => GameText.TierName(t);
 }
 #endif

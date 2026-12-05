@@ -68,15 +68,7 @@ public class PrefabLinker : EditorWindow
             {
                 currentTier = data.tier;
                 EditorGUILayout.Space(8);
-                string tierName = currentTier switch
-                {
-                    UnitTier.Normal => "연습생",
-                    UnitTier.Rare => "정규",
-                    UnitTier.Epic => "정예",
-                    UnitTier.Unique => "에이스",
-                    UnitTier.Legend => "전설",
-                    _ => currentTier.ToString()
-                };
+                string tierName = GameText.TierName(currentTier);
                 EditorGUILayout.LabelField($"── {tierName} ──", EditorStyles.boldLabel);
             }
 
@@ -85,17 +77,8 @@ public class PrefabLinker : EditorWindow
             // 유닛 이름 (읽기 전용)
             EditorGUILayout.LabelField(data.displayName, GUILayout.Width(120));
 
-            // 학원 표시
-            string family = data.family switch
-            {
-                UnitFamily.Metal => "아비도스",
-                UnitFamily.Salt => "백귀야행",
-                UnitFamily.Water => "트리니티",
-                UnitFamily.Organic => "게헨나",
-                UnitFamily.Acid => "밀레니엄",
-                UnitFamily.Gas => "기타",
-                _ => "?"
-            };
+            // 세력 표시
+            string family = GameText.FamilyName(data.family);
             EditorGUILayout.LabelField(family, GUILayout.Width(70));
 
             // 프리팹 필드 (드래그로 할당)

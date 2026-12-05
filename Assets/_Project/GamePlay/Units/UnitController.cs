@@ -3,7 +3,7 @@ using UnityEngine;
 /// <summary>
 /// 그리드 슬롯 위에 배치되어 자동으로 적을 공격하는 유닛.
 /// TargetSelector로 대상 선택 → 투사체/즉시 공격 실행.
-/// 학원 강화가 공격 수치에 반영된다.
+/// 세력 강화가 공격 수치에 반영된다.
 /// </summary>
 public class UnitController : MonoBehaviour
 {
@@ -39,7 +39,7 @@ public class UnitController : MonoBehaviour
     }
 
     /// <summary>
-    /// 학원 강화를 포함한 실제 공격력.
+    /// 세력 강화를 포함한 실제 공격력.
     /// </summary>
     public float GetEffectiveDamage()
     {
@@ -49,7 +49,7 @@ public class UnitController : MonoBehaviour
     }
 
     /// <summary>
-    /// 학원 강화를 포함한 실제 공격속도.
+    /// 세력 강화를 포함한 실제 공격속도.
     /// </summary>
     public float GetEffectiveAttackSpeed()
     {
@@ -67,7 +67,7 @@ public class UnitController : MonoBehaviour
     }
 
     /// <summary>
-    /// 학원 강화를 포함한 실제 상태이상 확률.
+    /// 세력 강화를 포함한 실제 상태이상 확률.
     /// </summary>
     public float GetEffectiveStatusChance()
     {

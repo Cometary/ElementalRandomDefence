@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using UnityEngine;
 
 /// <summary>
-/// 학원(계열)별 강화를 관리한다.
+/// 세력(계열)별 강화를 관리한다.
 /// 골드를 지불하여 공격력, 공격속도, 상태이상 확률을 올린다.
 /// </summary>
 public class SchoolUpgradeManager : MonoBehaviour
@@ -28,7 +28,7 @@ public class SchoolUpgradeManager : MonoBehaviour
     [Header("최대 레벨")]
     [SerializeField] private int _maxLevel = 20;
 
-    // [학원][강화종류] = 레벨
+    // [세력][강화종류] = 레벨
     private readonly Dictionary<UnitFamily, Dictionary<UpgradeType, int>> _levels = new();
 
     public event Action OnUpgradeChanged;
@@ -107,7 +107,7 @@ public class SchoolUpgradeManager : MonoBehaviour
     }
 
     /// <summary>
-    /// 학원별 공격력 배율을 반환한다. (비율 방식: 고정값을 더하면 방어력 체계가 무너진다)
+    /// 세력별 공격력 배율을 반환한다. (비율 방식: 고정값을 더하면 방어력 체계가 무너진다)
     /// </summary>
     public float GetDamageMultiplier(UnitFamily family)
     {
@@ -115,7 +115,7 @@ public class SchoolUpgradeManager : MonoBehaviour
     }
 
     /// <summary>
-    /// 학원별 공격속도 배율을 반환한다.
+    /// 세력별 공격속도 배율을 반환한다.
     /// </summary>
     public float GetAttackSpeedMultiplier(UnitFamily family)
     {
@@ -123,7 +123,7 @@ public class SchoolUpgradeManager : MonoBehaviour
     }
 
     /// <summary>
-    /// 학원별 상태이상 확률 보너스를 반환한다.
+    /// 세력별 상태이상 확률 보너스를 반환한다.
     /// </summary>
     public float GetStatusChanceBonus(UnitFamily family)
     {

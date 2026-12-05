@@ -329,7 +329,7 @@ public class BottomBarUI : MonoBehaviour
     }
 
     /// <summary>
-    /// 에이스 유닛이 핵심 재료로 들어가는 전설 합성 레시피를 수집한다.
+    /// 영웅 유닛이 핵심 재료로 들어가는 전설 합성 레시피를 수집한다.
     /// </summary>
     private void CollectLegendEntries(List<Entry> entries)
     {
@@ -394,7 +394,7 @@ public class BottomBarUI : MonoBehaviour
 
         string wild = wildcard != null
             ? $"<color={OkHex}>+{wildcard.displayName}</color>"
-            : $"<color={MissHex}>+여분 에이스 없음</color>";
+            : $"<color={MissHex}>+여분 영웅 없음</color>";
 
         return $"{core1}  {core2}  {wild}";
     }
@@ -407,8 +407,8 @@ public class BottomBarUI : MonoBehaviour
     }
 
     /// <summary>
-    /// 전설 합성의 '아무 에이스' 슬롯에 쓸 유닛을 고른다.
-    /// 핵심 재료로 예약된 몫을 뺀 여분이 가장 많은 에이스를 자동으로 선택한다.
+    /// 전설 합성의 '아무 영웅' 슬롯에 쓸 유닛을 고른다.
+    /// 핵심 재료로 예약된 몫을 뺀 여분이 가장 많은 영웅를 자동으로 선택한다.
     /// </summary>
     private UnitData PickWildcard(LegendRecipe recipe)
     {
@@ -653,13 +653,5 @@ public class BottomBarUI : MonoBehaviour
         return null;
     }
 
-    private static string TierName(UnitTier tier) => tier switch
-    {
-        UnitTier.Normal => "연습생",
-        UnitTier.Rare => "정규",
-        UnitTier.Epic => "정예",
-        UnitTier.Unique => "에이스",
-        UnitTier.Legend => "전설",
-        _ => tier.ToString()
-    };
+    private static string TierName(UnitTier tier) => GameText.TierName(tier);
 }

@@ -2,8 +2,8 @@ using UnityEngine;
 using UnityEngine.UI;
 
 /// <summary>
-/// 학원별 강화 UI.
-/// 6개 학원 × 3종 강화를 버튼으로 표시한다.
+/// 세력별 강화 UI.
+/// 6개 세력 × 3종 강화를 버튼으로 표시한다.
 /// </summary>
 public class SchoolUpgradeUI : MonoBehaviour
 {
@@ -47,7 +47,7 @@ public class SchoolUpgradeUI : MonoBehaviour
     }
 
     /// <summary>
-    /// 학원별 강화 목록을 표시한다.
+    /// 세력별 강화 목록을 표시한다.
     /// </summary>
     private void RefreshList()
     {
@@ -145,25 +145,7 @@ public class SchoolUpgradeUI : MonoBehaviour
         le.preferredHeight = height;
     }
 
-    private string GetFamilyName(UnitFamily f) => f switch
-    {
-        UnitFamily.Metal => "아비도스",
-        UnitFamily.Salt => "백귀야행",
-        UnitFamily.Water => "트리니티",
-        UnitFamily.Organic => "게헨나",
-        UnitFamily.Acid => "밀레니엄",
-        UnitFamily.Gas => "기타 학원",
-        _ => f.ToString()
-    };
+    private string GetFamilyName(UnitFamily f) => GameText.FamilyName(f);
 
-    private Color GetFamilyColor(UnitFamily f) => f switch
-    {
-        UnitFamily.Metal => new Color(0.9f, 0.8f, 0.4f),
-        UnitFamily.Salt => new Color(0.8f, 0.5f, 0.9f),
-        UnitFamily.Water => new Color(0.4f, 0.7f, 1f),
-        UnitFamily.Organic => new Color(1f, 0.5f, 0.5f),
-        UnitFamily.Acid => new Color(0.4f, 0.9f, 0.9f),
-        UnitFamily.Gas => new Color(0.8f, 0.8f, 0.8f),
-        _ => Color.white
-    };
+    private Color GetFamilyColor(UnitFamily f) => GameText.FamilyColor(f);
 }

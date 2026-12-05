@@ -15,19 +15,19 @@ public static class BalancePreset
     // 적 기본 체력/킬 골드 (enemyId → 체력, 골드)
     private static readonly Dictionary<string, (float hp, int gold)> EnemyValues = new()
     {
-        { "enemy_slime", (40f, 3) },
-        { "enemy_golem", (100f, 5) },
-        { "enemy_specter", (60f, 4) },
-        { "enemy_boss_drake", (480f, 12) },
-        { "enemy_boss_dragon", (800f, 18) },
-        { "enemy_boss_hydra", (1200f, 24) },
+        { "enemy_slime",       (40f,   3) },
+        { "enemy_golem",       (100f,  5) },
+        { "enemy_specter",     (60f,   4) },
+        { "enemy_boss_drake",  (480f,  12) },
+        { "enemy_boss_dragon", (800f,  18) },
+        { "enemy_boss_hydra",  (1200f, 24) },
     };
 
     // 지속 피해 틱 값 (statusType → 초당 피해). 스택 비례가 없으므로 작게 유지한다.
     private static readonly Dictionary<StatusType, float> TickValues = new()
     {
         { StatusType.Poison, 0.5f },
-        { StatusType.Burn, 0.75f },
+        { StatusType.Burn,   0.75f },
     };
 
     [MenuItem("Tools/ChemicalDefense/Apply Balance Preset")]
@@ -62,14 +62,14 @@ public static class BalancePreset
         var scaling = FindAsset<WaveScalingConfig>();
         if (scaling != null)
         {
-            scaling.hpGrowthPerWave = Set(log, "체력 성장/웨이브", scaling.hpGrowthPerWave, 1.055f);
-            scaling.hpBonusPerTenWaves = Set(log, "체력 10웨이브 단위 배율", scaling.hpBonusPerTenWaves, 1.3f);
-            scaling.defensePerWave = Set(log, "방어력/웨이브", scaling.defensePerWave, 0.25f);
+            scaling.hpGrowthPerWave        = Set(log, "체력 성장/웨이브", scaling.hpGrowthPerWave, 1.055f);
+            scaling.hpBonusPerTenWaves     = Set(log, "체력 10웨이브 단위 배율", scaling.hpBonusPerTenWaves, 1.3f);
+            scaling.defensePerWave         = Set(log, "방어력/웨이브", scaling.defensePerWave, 0.25f);
             scaling.defenseBonusPerTenWaves = Set(log, "방어력 10웨이브 단위 가산", scaling.defenseBonusPerTenWaves, 2f);
-            scaling.goldGrowthPerWave = Set(log, "킬골드 성장/웨이브", scaling.goldGrowthPerWave, 1.03f);
-            scaling.goldBonusPerTenWaves = Set(log, "킬골드 10웨이브 단위 배율", scaling.goldBonusPerTenWaves, 1.1f);
-            scaling.clearBonusGold = Mathf.RoundToInt(Set(log, "웨이브 클리어 보너스", scaling.clearBonusGold, 20f));
-            scaling.clearBonusGrowth = Set(log, "클리어 보너스 성장/웨이브", scaling.clearBonusGrowth, 1.02f);
+            scaling.goldGrowthPerWave      = Set(log, "킬골드 성장/웨이브", scaling.goldGrowthPerWave, 1.03f);
+            scaling.goldBonusPerTenWaves   = Set(log, "킬골드 10웨이브 단위 배율", scaling.goldBonusPerTenWaves, 1.1f);
+            scaling.clearBonusGold         = Mathf.RoundToInt(Set(log, "웨이브 클리어 보너스", scaling.clearBonusGold, 20f));
+            scaling.clearBonusGrowth       = Set(log, "클리어 보너스 성장/웨이브", scaling.clearBonusGrowth, 1.02f);
             EditorUtility.SetDirty(scaling);
         }
         else
@@ -131,13 +131,13 @@ public static class BalancePreset
         SetSerialized(expansion, "_baseCost", 10f, "칸 확장 시작 비용", log);
         SetSerialized(expansion, "_costMultiplier", 1.12f, "칸 확장 비용 배율", log);
 
-        // 학원 강화: 효과는 비율 방식, 비용은 25G에서 시작해 레벨마다 15%씩
+        // 세력 강화: 효과는 비율 방식, 비용은 25G에서 시작해 레벨마다 15%씩
         var upgrade = Object.FindFirstObjectByType<SchoolUpgradeManager>(FindObjectsInactive.Include);
-        SetSerialized(upgrade, "_baseCost", 25f, "학원 강화 시작 비용", log);
-        SetSerialized(upgrade, "_costMultiplier", 1.15f, "학원 강화 비용 배율", log);
-        SetSerialized(upgrade, "_damagePercentPerLevel", 0.08f, "학원 강화 공격력 증가율/레벨", log);
-        SetSerialized(upgrade, "_attackSpeedPercentPerLevel", 0.04f, "학원 강화 공속 증가율/레벨", log);
-        SetSerialized(upgrade, "_statusChancePerLevel", 0.03f, "학원 강화 특수효과 확률/레벨", log);
+        SetSerialized(upgrade, "_baseCost", 25f, "세력 강화 시작 비용", log);
+        SetSerialized(upgrade, "_costMultiplier", 1.15f, "세력 강화 비용 배율", log);
+        SetSerialized(upgrade, "_damagePercentPerLevel", 0.08f, "세력 강화 공격력 증가율/레벨", log);
+        SetSerialized(upgrade, "_attackSpeedPercentPerLevel", 0.04f, "세력 강화 공속 증가율/레벨", log);
+        SetSerialized(upgrade, "_statusChancePerLevel", 0.03f, "세력 강화 특수효과 확률/레벨", log);
     }
 
     /// <summary>

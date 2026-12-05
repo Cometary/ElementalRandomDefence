@@ -94,7 +94,7 @@ public class MergeSystem : MonoBehaviour
     }
 
     /// <summary>
-    /// 이 유닛이 재료로 들어가는 레시피 개수 (일반 합성 + 에이스의 전설 합성).
+    /// 이 유닛이 재료로 들어가는 레시피 개수 (일반 합성 + 영웅의 전설 합성).
     /// </summary>
     public int CountRecipesUsing(UnitData unit)
     {

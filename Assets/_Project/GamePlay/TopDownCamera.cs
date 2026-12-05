@@ -269,7 +269,7 @@ public class TopDownCamera : MonoBehaviour
     /// </summary>
     public void MoveToRecipeArea(Vector3 recipeOrigin)
     {
-        // 가로로 6개 학원이 배치되므로 중앙 지점으로 이동
+        // 가로로 6개 세력이 배치되므로 중앙 지점으로 이동
         JumpTo(recipeOrigin + new Vector3(35f, 0f, -6f));
         _targetHeight = 35f;
         _currentTilt = 70f;

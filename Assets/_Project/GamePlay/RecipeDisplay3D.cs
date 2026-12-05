@@ -74,7 +74,7 @@ public class RecipeDisplay3D : MonoBehaviour
 
     /// <summary>
     /// 3D 공간에 합성표를 배치한다.
-    /// 학원별로 행을 나누고, 각 행에 A + B = C 형태로 나열.
+    /// 세력별로 행을 나누고, 각 행에 A + B = C 형태로 나열.
     /// </summary>
     private void BuildDisplay()
     {
@@ -87,7 +87,7 @@ public class RecipeDisplay3D : MonoBehaviour
 
         var db = MergeSystem.Instance.Database;
 
-        // 결과 유닛의 학원별로 그룹핑
+        // 결과 유닛의 세력별로 그룹핑
         var families = new Dictionary<UnitFamily, List<MergeRecipe>>();
         foreach (var recipe in db.recipes)
         {
@@ -102,7 +102,7 @@ public class RecipeDisplay3D : MonoBehaviour
             UnitFamily.Organic, UnitFamily.Acid, UnitFamily.Gas
         };
 
-        // 학원마다 필요한 최대 재료 슬롯 수에 맞춰 폭을 계산
+        // 세력마다 필요한 최대 재료 슬롯 수에 맞춰 폭을 계산
         float currentX = 0f;
 
         foreach (var fam in order)
@@ -261,25 +261,7 @@ public class RecipeDisplay3D : MonoBehaviour
         return _tierColors != null ? _tierColors.GetColor(tier) : Color.white;
     }
 
-    private string GetFamilyName(UnitFamily f) => f switch
-    {
-        UnitFamily.Metal => "아비도스",
-        UnitFamily.Salt => "백귀야행",
-        UnitFamily.Water => "트리니티",
-        UnitFamily.Organic => "게헨나",
-        UnitFamily.Acid => "밀레니엄",
-        UnitFamily.Gas => "기타 학원",
-        _ => f.ToString()
-    };
+    private string GetFamilyName(UnitFamily f) => GameText.FamilyName(f);
 
-    private Color GetFamilyColor(UnitFamily f) => f switch
-    {
-        UnitFamily.Metal => new Color(0.9f, 0.8f, 0.4f),
-        UnitFamily.Salt => new Color(0.8f, 0.5f, 0.9f),
-        UnitFamily.Water => new Color(0.4f, 0.7f, 1f),
-        UnitFamily.Organic => new Color(1f, 0.5f, 0.5f),
-        UnitFamily.Acid => new Color(0.4f, 0.9f, 0.9f),
-        UnitFamily.Gas => new Color(0.8f, 0.8f, 0.8f),
-        _ => Color.white
-    };
+    private Color GetFamilyColor(UnitFamily f) => GameText.FamilyColor(f);
 }

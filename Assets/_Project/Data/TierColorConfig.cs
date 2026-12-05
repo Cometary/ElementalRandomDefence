@@ -12,6 +12,9 @@ public class TierColorConfig : ScriptableObject
     public Color uniqueColor = new Color(1f, 0.8f, 0.2f);    // 금색
     public Color legendColor = new Color(1f, 0.3f, 0.2f);    // 빨강
 
+    /// <summary>
+    /// 등급에 해당하는 색상을 반환한다.
+    /// </summary>
     public Color GetColor(UnitTier tier)
     {
         return tier switch
@@ -25,16 +28,11 @@ public class TierColorConfig : ScriptableObject
         };
     }
 
+    /// <summary>
+    /// 등급의 표시 이름을 반환한다. 이름은 GameText에서 관리한다.
+    /// </summary>
     public string GetTierName(UnitTier tier)
     {
-        return tier switch
-        {
-            UnitTier.Normal => "연습생",
-            UnitTier.Rare => "정규",
-            UnitTier.Epic => "정예",
-            UnitTier.Unique => "에이스",
-            UnitTier.Legend => "전설",
-            _ => "알 수 없음"
-        };
+        return GameText.TierName(tier);
     }
 }

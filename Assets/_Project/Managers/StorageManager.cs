@@ -4,7 +4,7 @@ using UnityEngine;
 
 /// <summary>
 /// 소환된 모든 유닛을 보관하는 창고.
-/// 학원별, 등급별로 정렬되며, 배치된 유닛 수도 추적한다.
+/// 세력별, 등급별로 정렬되며, 배치된 유닛 수도 추적한다.
 /// </summary>
 public class StorageManager : MonoBehaviour
 {
@@ -142,7 +142,7 @@ public class StorageManager : MonoBehaviour
     }
 
     /// <summary>
-    /// 학원별 → 등급별 → 이름순으로 정렬한다.
+    /// 세력별 → 등급별 → 이름순으로 정렬한다.
     /// </summary>
     private void SortEntries()
     {
